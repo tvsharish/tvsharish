@@ -1,6 +1,6 @@
 # Hi, I'm Harish
 
-AI/LLM engineer based in Hyderabad, India. About 8 years in ML, around 3 on LLM systems.
+AI/LLM engineer based in Hyderabad, India. About 8 years in ML, around 3 on LLM systems. **Open to remote roles and to relocation with visa sponsorship.**
 
 ## What I build
 - **Agents that write to real systems:** MCP tool servers, Strands agents on AWS Bedrock, with a preview-then-confirm step on every write.
@@ -16,4 +16,4 @@ AI/LLM engineer based in Hyderabad, India. About 8 years in ML, around 3 on LLM 
 ## Stack
 Python, PyTorch, LangChain/LangGraph, FastAPI, AWS (Bedrock, AgentCore), Docker, MCP.
 
-[LinkedIn](https://www.linkedin.com/in/tvsharishnaidu)
+Reach me on [LinkedIn](https://www.linkedin.com/in/tvsharishnaidu) or at tvsharish@gmail.com.
